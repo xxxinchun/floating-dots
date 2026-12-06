@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Floating Circles / Flow</title>
+<link rel="stylesheet" href="style.css">
+<script src="animation.js" defer></script>
+</head>
+<body>
+<main id="stage">
+<canvas id="canvas" aria-label="Six drifting circles with colors synchronized to music"></canvas>
+<header id="info"><h1>FLOATING CIRCLES / FLOW</h1><p id="status" aria-live="polite">LOCAL AUDIO / READY / 120 BPM / 4/4 / BAR 0 OF 48</p></header>
+<div id="start" class="overlay"><button id="startButton" class="primary">▶ &nbsp; Start with sound</button><p>Move your mouse or drag on the canvas.</p></div>
+<footer id="controls">
+  <p id="detail">Palette 1 / Spread 1.0</p>
+  <div class="toolbar">
+    <button id="play" aria-label="Play or pause">Play</button><button id="restart">Restart</button>
+    <div class="group" aria-label="Palette"><span>Palette</span><button data-palette="0" aria-pressed="true">1</button><button data-palette="1" aria-pressed="false">2</button><button data-palette="2" aria-pressed="false">3</button></div>
+    <div class="group" aria-label="Spread"><span>Spread</span><button id="less" aria-label="Decrease spread">−</button><button id="more" aria-label="Increase spread">+</button></div>
+    <button id="fullscreen">Fullscreen</button><button id="hide">Hide UI</button>
+  </div>
+  <p class="hint">SPACE play/pause · R restart · 1/2/3 palette · ↑/↓ spread · F fullscreen · H hide UI</p>
+  <p id="error" role="alert" hidden></p>
+</footer>
+<button id="show" hidden>Show UI</button>
+<audio id="music" preload="auto" src="music.mp3"></audio>
+</main>
+</body></html>
